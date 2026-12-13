@@ -2,7 +2,7 @@
 
 A single-page academic portfolio for **Naceur El Ayeb**, Assistant Professor of Biological Sciences and Head of the Department of Environmental Sciences and Nutrition, ISSAT-Mahdia, University of Monastir.
 
-Live site: https://naceur-el-ayeb-academic-portfolio-4er92l.freebuff.site
+Live site: https://naceurelayeb.github.io/naceur-el-ayeb-portfolio/
 
 ## Stack
 
