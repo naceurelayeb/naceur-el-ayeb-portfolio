@@ -30,7 +30,7 @@ export const profile = {
   institution: "Institut Supérieur des Sciences Appliquées et de Technologie de Mahdia (ISSAT-Mahdia)",
   university: 'Université de Monastir, Tunisie',
   email: 'Naceur.ayeb@issatmh.u-monastir.tn',
-  phone: '+216 73 687 190',
+  phone: '+216 52 888 042',
   fax: '+216 73 687 510',
   address: 'ISSAT-Mahdia, Rejiche — 5121 Mahdia, Tunisie',
   orcid: '0000-0001-9869-2065',
