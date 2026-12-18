@@ -19,6 +19,7 @@ export const profile = {
   institution: "Higher Institute of Applied Sciences and Technology of Mahdia (ISSAT-Mahdia)",
   university: "University of Monastir, Tunisia",
   email: "Naceur.ayeb@issatmh.u-monastir.tn",
+  personalEmails: ["ayebnaceur1970@gmail.com", "ayebnaceur@yahoo.fr"],
   phone: "+216 52 888 042",
   fax: "+216 73 687 510",
   address: "ISSAT-Mahdia, Rejiche — 5121 Mahdia, Tunisia",
@@ -29,13 +30,13 @@ export const profile = {
   cvFile: asset("/cv/naceur-el-ayeb-cv.pdf"),
   yearsExperience: 31,
   intro:
-    "I am an assistant professor of biological sciences at the University of Monastir, where I lead the Department of Environmental Sciences and Nutrition at ISSAT-Mahdia. For more than thirty years my research has followed one question: how plants respond to a hostile environment — drought, salinity, polluted sea spray and trace metals — and how that knowledge can protect coastal ecosystems and improve food quality.",
+    "I am an assistant professor of biological sciences at the University of Monastir, where I have led the Department of Environmental Sciences and Nutrition at ISSAT-Mahdia since 2024. For more than thirty years my research has followed one question: how plants respond to a hostile environment — drought, salinity, polluted sea spray and trace metals — and how that knowledge can protect coastal ecosystems and improve food quality.",
   introShort:
     "Plant ecophysiologist working at the meeting point of environmental stress, coastal ecosystem health and food science.",
 }
 
 export const stats = [
-  { value: "31", label: "Years in higher education", note: "1992 – present" },
+  { value: "31", label: "Years in higher education", note: "since 1995" },
   { value: "22", label: "Scientific publications", note: "Total impact factor 39.9" },
   { value: "07", label: "H-index", note: "ResearchGate, 661 citations" },
   { value: "02", label: "PhD theses co-supervised", note: "25 Master's · 40 final projects" },
@@ -43,10 +44,10 @@ export const stats = [
 
 export const about = {
   paragraphs: [
-    "Naceur El Ayeb is an assistant professor of biological sciences (plant ecophysiology) and head of the Department of Environmental Sciences and Nutrition at the Higher Institute of Applied Sciences and Technology of Mahdia, University of Monastir. His academic training took place at the University of Sfax, the University of Tunis II and the University of Tunis El Manar, where he completed a doctorate in biological sciences in 2001 on the decline of Tunisian coastal forests under polluted sea spray.",
+    "Naceur El Ayeb is an assistant professor of biological sciences (plant ecophysiology) and head of the Department of Environmental Sciences and Nutrition at the Higher Institute of Applied Sciences and Technology of Mahdia, University of Monastir. His academic training took place at the University of Sfax and the University of Tunis El Manar, where he completed a doctorate in biological sciences in 2001 on the decline of Tunisian coastal forests under polluted sea spray.",
     "His scientific work began in the forest ecophysiology laboratory of INRGREF, within national mobilising research programmes on brackish water use, salt resistance in crops and the behaviour of forest trees under environmental stress. It continued through the plant ecophysiology laboratory, the laboratory of Genetics, Biodiversity and Valorisation of Bioresources (GBVB), the research unit on Analyses and Processes Applied to the Environment (APAE), and today the Bioresources: Integrative Biology and Valorisation laboratory (BIOLIVAL, LR14ES06).",
-    "Teaching has taken him across four universities. He taught botany and plant ecology at the Faculty of Sciences of Sfax, plant physiology and environmental biology at the Faculty of Sciences of Monastir and the Higher Institute of Biotechnology of Monastir, and — during six years of technical cooperation — plant morphology, genetics and plant physiology at the Faculty of Education of Al-Rustaq in the Sultanate of Oman. Since 2015 he has taught plant biology, ecophysiology under environmental stress, soil depollution, waste valorisation and environmental management at ISSAT-Mahdia.",
-    "Alongside research and teaching, he carries institutional responsibility: elected director of the Department of Environmental Sciences and Nutrition (2024–2027), former director of the 4C Career and Skills Certification Centre (2022–2026), director of the Quality Office (2020–2023), lead auditor and implementer of ISO 21001:2018, and coordinator of the professional Master's programme in Ecotoxicology and Environmental Monitoring. He also coordinates the institute's scientific and cultural association (ASCIM) and its environmental science club, and takes an active part in regional projects on composting, vermicomposting and the circular economy in Mahdia.",
+    "Teaching has taken him across four universities. He taught botany and plant ecology at the Faculty of Sciences of Sfax, plant physiology and environmental biology at the Faculty of Sciences of Monastir and the Higher Institute of Biotechnology of Monastir, and — during six years of technical cooperation — plant morphology, genetics and plant physiology at the Faculty of Education of Al-Rustaq in the Sultanate of Oman. Since 2015 he has taught plant biology and plant physiology, ecophysiology under environmental stress, soil depollution, waste valorisation and environmental management at ISSAT-Mahdia.",
+    "Alongside research and teaching, he carries institutional responsibility: elected director of the Department of Environmental Sciences and Nutrition (2024–2027), director of the 4C Career and Skills Certification Centre (since 2022), member of the Quality Office (since 2020), lead auditor and implementer of ISO 21001:2018, and coordinator of the professional Master's programme in Ecotoxicology and Environmental Monitoring. He also chairs the institute's scientific and cultural association (ASCIM, since 2021) and its environmental science club, and takes an active part in regional projects on composting, vermicomposting and the circular economy in Mahdia.",
   ],
   facts: [
     { label: "Position", value: "Assistant Professor (Maître-assistant), Biological Sciences" },
@@ -78,7 +79,7 @@ export const timeline: TimelineItem[] = [
   {
     period: "1993 – 1995",
     title: "Diploma of Advanced Studies (DEA), Plant Physiology",
-    organisation: "University of Tunis II, Faculty of Sciences of Tunis",
+    organisation: "University of Tunis El Manar, Faculty of Sciences of Tunis",
     detail:
       "Thesis: “Résistance à la sécheresse chez le caroubier (Ceratonia siliqua L.): caractérisation des cires cuticulaires foliaires” (87 p.). Supervisor: Pr. B. Henchi, INRGREF. Defended 15 April 1995. Mention: Bien.",
     kind: "degree",
@@ -114,7 +115,7 @@ export const positions: TimelineItem[] = [
     kind: "position",
   },
   {
-    period: "2022 – 2026",
+    period: "2022 – present",
     title: "Director, 4C Centre for Careers and Skills Certification",
     organisation: "ISSAT-Mahdia",
     kind: "position",
@@ -342,6 +343,7 @@ export const publications: Publication[] = [
     authors: "N. El Ayeb, M. Ksontini, B. Henchi, J.P. Garrec",
     venue: "Revue Forestière Française",
     details: "56 (3), 213–218",
+    doi: "https://doi.org/10.4267/2042/5093",
     type: "journal",
   },
   {
@@ -352,6 +354,7 @@ export const publications: Publication[] = [
     authors: "N. El Ayeb, B. Henchi, J.P. Garrec, M.N. Rejeb",
     venue: "Annals of Forest Science",
     details: "61 (3), 283–291",
+    doi: "https://doi.org/10.1051/forest:2004021",
     impactFactor: "3.775",
     type: "journal",
   },
@@ -363,6 +366,7 @@ export const publications: Publication[] = [
     authors: "H. Hajlaoui, N. El Ayeb, M. Denden",
     venue: "Photosynthetica",
     details: "47 (4), 517–527",
+    doi: "https://doi.org/10.1007/s11099-009-0077-5",
     impactFactor: "2.482",
     type: "journal",
   },
@@ -374,6 +378,7 @@ export const publications: Publication[] = [
     authors: "H. Hajlaoui, M. Denden, N. El Ayeb",
     venue: "Acta Physiologiae Plantarum",
     details: "31 (4), 787–796",
+    doi: "https://doi.org/10.1007/s11738-009-0293-4",
     impactFactor: "2.736",
     type: "journal",
   },
@@ -385,6 +390,7 @@ export const publications: Publication[] = [
     authors: "H. Hajlaoui, M. Denden, N. El Ayeb",
     venue: "Industrial Crops and Products",
     details: "30 (1), 144–151",
+    doi: "https://doi.org/10.1016/j.indcrop.2009.03.003",
     impactFactor: "6.449",
     type: "journal",
   },
@@ -396,6 +402,7 @@ export const publications: Publication[] = [
     authors: "H. Hajlaoui, N. El Ayeb, J.P. Garrec, M. Denden",
     venue: "Industrial Crops and Products",
     details: "31 (1), 122–130",
+    doi: "https://doi.org/10.1016/j.indcrop.2009.09.007",
     impactFactor: "6.449",
     type: "journal",
   },
@@ -439,6 +446,7 @@ export const publications: Publication[] = [
       "J. Ben Lamine, M.A. Boujbiha, S. Dahane, A. Ben Cherifa, A. Khlifi, H. Chahdoura, M.T. Yakoubi, S. Ferchichi, O. Ahrazem, N. El Ayeb, L. Achour",
     venue: "Environmental Science and Pollution Research",
     details: "pp. 1–16",
+    doi: "https://doi.org/10.1007/s11356-019-04339-3",
     impactFactor: "4.306",
     quartile: "Q1",
     type: "journal",
@@ -472,10 +480,10 @@ export const publications: Publication[] = [
     authors: "N. El Ayeb, S. Sana, K. Boubaker, A. Sami",
     venue: "Food Science & Nutrition Technology",
     details: "6 (1), 1–17",
+    doi: "https://doi.org/10.23880/fsnt-16000256",
     impactFactor: "1.822",
     quartile: "Q4",
     type: "journal",
-    note: "DOI reference incomplete in the source CV.",
   },
   {
     id: 18,
@@ -520,6 +528,7 @@ export const publications: Publication[] = [
       "Influence of harvesting period on essential oil: composition, bioactivity of Cymbopogon citratus (DC.) Stapf and insecticidal activity against Tribolium castaneum (Herbst, 1797) in stored product",
     authors: "I. Lahmar, N. Ayeb",
     venue: "Euro-Mediterranean Journal for Environmental Integration",
+    doi: "https://doi.org/10.1007/s41207-025-00756-8",
     impactFactor: "2",
     quartile: "Q3",
     type: "journal",
@@ -994,7 +1003,7 @@ export const leadership: LeadershipItem[] = [
   },
   {
     title: "Director of the 4C Centre for Careers and Skills Certification",
-    period: "2022 – 2026",
+    period: "2022 – present",
     detail: "Career development, certification and student-entrepreneurship services.",
   },
   {
@@ -1003,9 +1012,13 @@ export const leadership: LeadershipItem[] = [
     detail: "Also third-party auditor for ISO 21001 certification at ENISo (October 2026).",
   },
   {
-    title: "Director of the Quality Office",
-    period: "2020 – 2023",
+    title: "Member of the Quality Office",
+    period: "2020 – present",
     detail: "Quality assurance at institute level; certified ISO 22000.",
+  },
+  {
+    title: "President of the Scientific and Cultural Association of the Institute (ASCIM)",
+    period: "2021 – present",
   },
   {
     title: "Head of the project for the rehabilitation of degree programmes (CQPAH)",

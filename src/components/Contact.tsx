@@ -46,13 +46,22 @@ export default function Contact() {
                   </dt>
                   <div>
                     <dt className="label text-[0.5625rem] text-ivory/45">{t.contact.emailLabel}</dt>
-                    <dd className="mt-1.5">
+                    <dd className="mt-1.5 flex flex-col gap-1">
                       <a
                         href={`mailto:${profile.email}`}
                         className="link-underline text-[0.9375rem] text-ivory/90"
                       >
                         {profile.email}
                       </a>
+                      {profile.personalEmails.map((mail) => (
+                        <a
+                          key={mail}
+                          href={`mailto:${mail}`}
+                          className="link-underline text-[0.9375rem] text-ivory/90"
+                        >
+                          {mail}
+                        </a>
+                      ))}
                     </dd>
                   </div>
                 </div>

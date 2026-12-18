@@ -30,7 +30,7 @@ const en = {
     researchGate: "ResearchGate",
     contact: "Contact",
     portraitAlt: "Portrait of Naceur El Ayeb",
-    est: "EST. 1998",
+    est: "EST. 1995",
   },
   about: {
     eyebrow: "About",
@@ -200,7 +200,7 @@ const en = {
     intro:
       "I welcome enquiries from research groups working on plant stress physiology, coastal ecosystems, aromatic plants and waste valorisation, and from students seeking supervision.",
     write: "Write to me",
-    emailLabel: "Professional email",
+    emailLabel: "Email",
     addressLabel: "Institutional address",
     phoneLabel: "Telephone",
     fax: "Fax",
@@ -249,7 +249,7 @@ const fr: Ui = {
     researchGate: "ResearchGate",
     contact: "Contact",
     portraitAlt: "Portrait de Naceur El Ayeb",
-    est: "DEPUIS 1998",
+    est: "DEPUIS 1995",
   },
   about: {
     eyebrow: "À propos",
@@ -420,7 +420,7 @@ const fr: Ui = {
     intro:
       "Je suis ouvert aux demandes des équipes qui travaillent sur la physiologie du stress chez les plantes, les écosystèmes littoraux, les plantes aromatiques et la valorisation des déchets, ainsi qu'aux étudiants qui cherchent un encadrement.",
     write: "Écrivez-moi",
-    emailLabel: "Courriel professionnel",
+    emailLabel: "Courriels",
     addressLabel: "Adresse institutionnelle",
     phoneLabel: "Téléphone",
     fax: "Fax",

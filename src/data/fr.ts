@@ -30,6 +30,7 @@ export const profile = {
   institution: "Institut Supérieur des Sciences Appliquées et de Technologie de Mahdia (ISSAT-Mahdia)",
   university: 'Université de Monastir, Tunisie',
   email: 'Naceur.ayeb@issatmh.u-monastir.tn',
+  personalEmails: ['ayebnaceur1970@gmail.com', 'ayebnaceur@yahoo.fr'],
   phone: '+216 52 888 042',
   fax: '+216 73 687 510',
   address: 'ISSAT-Mahdia, Rejiche — 5121 Mahdia, Tunisie',
@@ -40,13 +41,13 @@ export const profile = {
   cvFile: asset('/cv/naceur-el-ayeb-cv.pdf'),
   yearsExperience: 31,
   intro:
-    "Je suis maître-assistant en sciences biologiques à l'Université de Monastir, où je dirige le département des Sciences de l'environnement et de la nutrition à l'ISSAT-Mahdia. Depuis plus de trente ans, mes recherches suivent une même question : comment les plantes répondent à un environnement hostile — sécheresse, salinité, embruns marins pollués et métaux traces — et comment ces connaissances peuvent protéger les écosystèmes littoraux et améliorer la qualité des aliments.",
+    "Je suis maître-assistant en sciences biologiques à l'Université de Monastir, où je dirige le département des Sciences de l'environnement et de la nutrition à l'ISSAT-Mahdia depuis 2024. Depuis plus de trente ans, mes recherches suivent une même question : comment les plantes répondent à un environnement hostile — sécheresse, salinité, embruns marins pollués et métaux traces — et comment ces connaissances peuvent protéger les écosystèmes littoraux et améliorer la qualité des aliments.",
   introShort:
     "Écophysiologiste végétal, au croisement des contraintes environnementales, de la santé des écosystèmes littoraux et des sciences des aliments.",
 }
 
 export const stats = [
-  { value: '31', label: "Années dans l'enseignement supérieur", note: "1992 – aujourd'hui" },
+  { value: '31', label: "Années dans l'enseignement supérieur", note: "depuis 1995" },
   { value: '22', label: 'Publications scientifiques', note: "Facteur d'impact total 39,9" },
   { value: '07', label: 'Indice h', note: 'ResearchGate, 661 citations' },
   { value: '02', label: 'Thèses de doctorat co-encadrées', note: "25 mémoires de master · 40 projets de fin d'études" },
@@ -54,10 +55,10 @@ export const stats = [
 
 export const about = {
   paragraphs: [
-    "Naceur El Ayeb est maître-assistant en sciences biologiques (écophysiologie végétale) et chef du département des Sciences de l'environnement et de la nutrition à l'Institut Supérieur des Sciences Appliquées et de Technologie de Mahdia, Université de Monastir. Sa formation universitaire s'est déroulée à l'Université de Sfax, à l'Université de Tunis II et à l'Université de Tunis El Manar, où il a soutenu en 2001 un doctorat en sciences biologiques sur le dépérissement des forêts littorales tunisiennes sous les embruns marins pollués.",
+    "Naceur El Ayeb est maître-assistant en sciences biologiques (écophysiologie végétale) et chef du département des Sciences de l'environnement et de la nutrition à l'Institut Supérieur des Sciences Appliquées et de Technologie de Mahdia, Université de Monastir. Sa formation universitaire s'est déroulée à l'Université de Sfax et à l'Université de Tunis El Manar, où il a soutenu en 2001 un doctorat en sciences biologiques sur le dépérissement des forêts littorales tunisiennes sous les embruns marins pollués.",
     "Ses travaux ont commencé au laboratoire d'écophysiologie forestière de l'INRGREF, dans le cadre de programmes nationaux mobilisateurs sur l'utilisation des eaux saumâtres, la résistance au sel des cultures et le comportement des arbres forestiers sous contrainte environnementale. Ils se sont poursuivis au laboratoire d'écophysiologie végétale, au laboratoire de Génétique, Biodiversité et Valorisation des Bioressources (GBVB), à l'unité de recherche Analyses et Procédés Appliqués à l'Environnement (APAE), et aujourd'hui au laboratoire Bioressources : Biologie Intégrative et Valorisation (BIOLIVAL, LR14ES06).",
-    "L'enseignement l'a conduit dans quatre universités. Il a enseigné la botanique et l'écologie végétale à la Faculté des Sciences de Sfax, la physiologie végétale et la biologie de l'environnement à la Faculté des Sciences de Monastir et à l'Institut Supérieur de Biotechnologie de Monastir, et — pendant six années de coopération technique — la morphologie végétale, la génétique et la physiologie végétale à la Faculté d'Éducation d'Al-Rustaq, au Sultanat d'Oman. Depuis 2015, il enseigne à l'ISSAT-Mahdia la biologie végétale, l'écophysiologie sous contrainte environnementale, la dépollution des sols, la valorisation des déchets et la gestion de l'environnement.",
-    "Parallèlement à la recherche et à l'enseignement, il assume des responsabilités institutionnelles : directeur élu du département des Sciences de l'environnement et de la nutrition (2024–2027), ancien directeur du Centre 4C de carrières et de certification des compétences (2022–2026), directeur du Bureau Qualité (2020–2023), auditeur principal et metteur en œuvre de l'ISO 21001:2018, et coordinateur du master professionnel en écotoxicologie et suivi environnemental. Il coordonne aussi l'association scientifique et culturelle de l'institut (ASCIM) et son club des sciences de l'environnement, et prend une part active aux projets régionaux sur le compostage, le lombricompostage et l'économie circulaire à Mahdia.",
+    "L'enseignement l'a conduit dans quatre universités. Il a enseigné la botanique et l'écologie végétale à la Faculté des Sciences de Sfax, la physiologie végétale et la biologie de l'environnement à la Faculté des Sciences de Monastir et à l'Institut Supérieur de Biotechnologie de Monastir, et — pendant six années de coopération technique — la morphologie végétale, la génétique et la physiologie végétale à la Faculté d'Éducation d'Al-Rustaq, au Sultanat d'Oman. Depuis 2015, il enseigne à l'ISSAT-Mahdia la biologie et la physiologie végétales, l'écophysiologie sous contrainte environnementale, la dépollution des sols, la valorisation des déchets et la gestion de l'environnement.",
+    "Parallèlement à la recherche et à l'enseignement, il assume des responsabilités institutionnelles : directeur élu du département des Sciences de l'environnement et de la nutrition (2024–2027), directeur du Centre 4C de carrières et de certification des compétences (depuis 2022), membre du Bureau Qualité (depuis 2020), auditeur principal et metteur en œuvre de l'ISO 21001:2018, et coordinateur du master professionnel en écotoxicologie et surveillance environnementale. Il préside aussi l'association scientifique et culturelle de l'institut (ASCIM, depuis 2021) et son club des sciences de l'environnement, et prend une part active aux projets régionaux sur le compostage, le lombricompostage et l'économie circulaire à Mahdia.",
   ],
   facts: [
     { label: 'Poste', value: 'Maître-assistant, sciences biologiques' },
@@ -81,7 +82,7 @@ export const timeline: TimelineItem[] = [
   {
     period: '1993 – 1995',
     title: "Diplôme d'études approfondies (DEA), physiologie végétale",
-    organisation: 'Université de Tunis II, Faculté des Sciences de Tunis',
+    organisation: 'Université de Tunis El Manar, Faculté des Sciences de Tunis',
     detail:
       "Thèse : « Résistance à la sécheresse chez le caroubier (Ceratonia siliqua L.) : caractérisation des cires cuticulaires foliaires » (87 p.). Directeur : Pr. B. Henchi, INRGREF. Soutenance le 15 avril 1995. Mention : Bien.",
     kind: 'degree',
@@ -117,14 +118,14 @@ export const positions: TimelineItem[] = [
     kind: 'position',
   },
   {
-    period: '2022 – 2026',
+    period: "2022 – aujourd'hui",
     title: 'Directeur du Centre 4C de carrières et de certification des compétences',
     organisation: 'ISSAT-Mahdia',
     kind: 'position',
   },
   {
     period: '2021 – 2024',
-    title: 'Coordinateur du master professionnel en écotoxicologie et suivi environnemental (ECOSEV)',
+    title: 'Coordinateur du master professionnel en écotoxicologie et surveillance environnementale (ECOSEV)',
     organisation: 'ISSAT-Mahdia',
     kind: 'position',
   },
@@ -415,7 +416,7 @@ export const leadership: LeadershipItem[] = [
   },
   {
     title: 'Directeur du Centre 4C de carrières et de certification des compétences',
-    period: '2022 – 2026',
+    period: "2022 – aujourd'hui",
     detail: "Développement de carrière, certification et services d'entrepreneuriat étudiant.",
   },
   {
@@ -425,9 +426,13 @@ export const leadership: LeadershipItem[] = [
     detail: "Également auditeur tiers pour la certification ISO 21001 à l'ENISo (octobre 2026).",
   },
   {
-    title: 'Directeur du Bureau Qualité',
-    period: '2020 – 2023',
+    title: 'Membre du Bureau Qualité',
+    period: "2020 – aujourd'hui",
     detail: "Assurance qualité à l'échelle de l'institut ; certifié ISO 22000.",
+  },
+  {
+    title: "Président de l'Association Scientifique et Culturelle de l'Institut (ASCIM)",
+    period: "2021 – aujourd'hui",
   },
   {
     title: "Chef du projet de réhabilitation des parcours de formation (CQPAH)",
@@ -436,7 +441,7 @@ export const leadership: LeadershipItem[] = [
       "Conception et accréditation de programmes, Direction Générale de la Rénovation Universitaire (DGRU).",
   },
   {
-    title: 'Coordinateur du master professionnel en écotoxicologie et suivi environnemental (ECOSEV)',
+    title: 'Coordinateur du master professionnel en écotoxicologie et surveillance environnementale (ECOSEV)',
     period: '2021 – 2024',
     detail: 'Conception des programmes, encadrement des mémoires et jurys d\'examen.',
   },
